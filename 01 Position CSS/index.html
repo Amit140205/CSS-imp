@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+        .container{
+            width: 70%;
+            height: 1000px;
+            background-color: bisque;
+            border: 2px solid black;
+            position: relative;
+        }
+        .box{
+            width: 200px;
+            height: 200px;
+            display: inline-block;
+            margin: 10px;
+            box-sizing: border-box;
+        }
+        #box1{
+            background-color: aqua;
+            position: fixed;
+            right: 0;
+            bottom: 0;
+        }
+        #box2{
+            background-color: rgb(21, 255, 0);
+            position: relative;
+            top: 100px;
+        }
+        #box3{
+            background-color: rgb(255, 0, 195);
+        }
+        #box4{
+            background-color: rgb(4, 0, 255);
+            position: absolute;
+            top: 100px;
+        }
+        #box5{
+            background-color: rgb(255, 251, 0);
+        }
+        #box6{
+            background-color: rgb(255, 81, 0);
+            position: sticky;
+            top: 0;
+        }
+        .container1{
+            width: 70%;
+            height: 1000px;
+            background-color: violet;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+        <div class="box" id="box5"></div>
+        <div class="box" id="box6"></div>
+    </div>
+    <div class="container1"></div>
+</body>
+</html>

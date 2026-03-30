@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Template Concept</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100%;
+            height: 100%;
+        }
+        .container{
+            width: 100%;
+            height: 100%;
+            display: grid;
+            background-color: antiquewhite;
+            padding: 2rem;
+            gap: 2rem;
+
+            grid-template-areas: 
+               "Header Header Header"
+               "Sidebar MainContent MainContent"
+               "Sidebar Content1 Content2"
+               "Footer Footer Footer"
+            ;
+        }
+        .item{
+            background-color: greenyellow;
+            border: 2px solid black;
+            padding: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+        }
+        #Header{
+            grid-area: Header;
+        }
+        #Sidebar{
+            grid-area: Sidebar;
+        }
+        #MainContent{
+            grid-area: MainContent;
+        }
+        #Content1{
+            grid-area: Content1;
+        }
+        #Content2{
+            grid-area: Content2;
+        }
+        #Footer{
+            grid-area: Footer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item" id="Header">Header</div>
+        <div class="item" id="Sidebar">Sidebar</div>
+        <div class="item" id="MainContent">Main Content</div>
+        <div class="item" id="Content1">Content1</div>
+        <div class="item" id="Content2">Content2</div>
+        <div class="item" id="Footer">Footer</div>
+    </div>
+</body>
+</html>

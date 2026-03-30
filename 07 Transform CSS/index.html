@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>07 Transform CSS</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            width: 400px;
+            height: 400px;
+            background-color: orange;
+            border: 2px solid black;
+            /* margin: 3rem; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            transition-property: all;
+            transition-duration: 2s;
+            transition-timing-function: ease-in-out;
+        }
+        p{
+            font-size: 2rem;
+            color: white;
+        }
+        .box:hover{
+            /* transform: rotate(90deg); */
+            /* transform: scale(1.5); */
+            /* transform: skew(30deg); */
+            transform: translate(100px,100px);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p>Hello Amit,this side!!</p>
+    </div>
+</body>
+</html>

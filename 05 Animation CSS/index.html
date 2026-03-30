@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations in CSS</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100vw;
+            height: 100vh;
+        }
+        .container{
+            width: 100%;
+            height: 100%;
+            background-color: antiquewhite;
+            padding: 2rem;
+        }
+        .item1{
+            width: 400px;
+            height: 100px;
+            border: 2px solid black;
+            background-color: brown;
+            border-radius: 2rem;
+
+            position: relative;
+
+            animation-name: movement;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            /* animation-delay: 2s; */
+            animation-timing-function: ease-in-out;
+            animation-direction: alternate;
+        }
+        @keyframes movement {
+            from{
+                top: 0;
+                left: 0;
+            }
+            to{
+                top: 0;
+                left: 700px;
+            }
+        }
+        .item2{
+            width: 400px;
+            height: 100px;
+            border: 2px solid black;
+            background-color: brown;
+            border-radius: 2rem;
+            position: relative;
+            animation-name: rightmovement;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            /* animation-delay: 2s; */
+            animation-timing-function: ease-in-out;
+            animation-direction: alternate;
+        }
+        @keyframes rightmovement {
+            from{
+                top:350px;
+                left:700px;
+            }
+            to{
+                top:350px;
+                left:0;
+            }
+        }
+        .circle{
+            width: 100px;
+            height: 100px;
+            border: 2px solid black;
+            background-color: brown;
+            border-radius:100px;
+            position: relative;
+            animation-name: circlemovement;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in-out;
+            animation-direction: alternate;
+        }
+        @keyframes circlemovement {
+            0%{
+                top: 0;
+                left: 0;
+            }
+            30%{
+                top: 350px;
+                left: 700px;
+            }
+            60%{
+                top: 0;
+                left: 700px;
+            }
+            100%{
+                top: 350px;
+                left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item1"></div>
+        <div class="circle"></div>
+        <div class="item2"></div>
+    </div>
+</body>
+</html>
